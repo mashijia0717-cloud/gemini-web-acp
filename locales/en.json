@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Web",
+  "description": "Run Cindy tasks with the Gemini web app (gemini.google.com) directly over ACP using your Google account or visitor mode.",
+  "whenToUse": "Use when running Cindy tasks with Gemini web app models (such as 4 Carbon, 4 Neon, 3.6 Flash, 3.1 Pro, or Auto) through the Gemini Web ACP engine."
+}

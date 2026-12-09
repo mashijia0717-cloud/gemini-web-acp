@@ -1,0 +1,5 @@
+{
+  "name": "Gemini 网页版",
+  "description": "通过原生 ACP 执行引擎直连 Gemini 网页版（gemini.google.com），使用 Google 账号或访客模式运行 Cindy 任务。",
+  "whenToUse": "当需要使用 Gemini 网页版模型（如 4 Carbon、4 Neon、3.6 Flash、3.1 Pro 或 Auto）作为 Cindy 任务执行引擎时使用。"
+}

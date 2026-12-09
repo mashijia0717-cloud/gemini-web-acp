@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "id": "gemini-web-acp",
+  "name": "Gemini Web",
+  "icon": "assets/icon.png",
+  "description": "Run Cindy tasks with the Gemini web app (gemini.google.com) directly over ACP using your Google account or visitor mode.",
+  "whenToUse": "Use when running Cindy tasks with Gemini web app models (such as 4 Carbon, 4 Neon, 3.6 Flash, 3.1 Pro, or Auto) through the Gemini Web ACP engine.",
+  "version": "0.1.2",
+  "minCindyVersion": "0.1.165",
+  "locales": {
+    "en": "locales/en.json",
+    "zh-CN": "locales/zh-CN.json"
+  },
+  "readme": {
+    "en": "README.md",
+    "zh-CN": "README.zh-CN.md"
+  },
+  "entry": "main.js",
+  "launch": "resident",
+  "settingsHtml": "settings.html",
+  "node": {
+    "entry": "node/worker.cjs",
+    "protocol": "json-rpc-stdio",
+    "lifecycle": "on-demand",
+    "idleTimeoutSeconds": 60,
+    "inheritEnv": true,
+    "entries": [
+      "node/gemini-web-acp.cjs"
+    ]
+  },
+  "harnesses": [
+    {
+      "id": "gemini-web",
+      "name": "Gemini Web",
+      "description": "Runs tasks directly against gemini.google.com (StreamGenerate) with your Google account or visitor mode.",
+      "protocol": "acp",
+      "entry": "node/gemini-web-acp.cjs",
+      "locales": {
+        "zh-CN": {
+          "name": "Gemini 网页版",
+          "description": "使用 Google 账号或访客模式直连 gemini.google.com（StreamGenerate）运行任务。"
+        }
+      }
+    }
+  ]
+}
